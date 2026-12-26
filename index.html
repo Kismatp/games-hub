@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kismat's games: 10 games in 10 days</title>
+  <meta name="description" content="Every game from Kismat Poudel's 10 games in 10 days challenge, free to play in the browser.">
+  <link rel="canonical" href="https://games.kismatpoudel.com.np/">
+  <meta name="theme-color" content="#f2c14e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://games.kismatpoudel.com.np/">
+  <meta property="og:title" content="Kismat's games: 10 games in 10 days">
+  <meta property="og:description" content="Free to play in the browser, on a phone or a computer.">
+  <meta property="og:image" content="https://games.kismatpoudel.com.np/covers/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="hub.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="owner" href="https://kismatpoudel.com.np/">
+      <span>This site belongs to <strong>Kismat</strong></span>
+      <span class="address">kismatpoudel.com.np</span>
+    </a>
+    <div class="challenge">
+      <h1>10 games in 10 days</h1>
+      <p><span id="count">5</span> made so far</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Large screens only. hub.js fills it from the list below. -->
+    <section class="stage" aria-label="Selected game">
+      <div class="panel">
+        <h2 id="stage-name"></h2>
+        <p class="nepali" id="stage-nepali" lang="ne"></p>
+        <p class="about" id="stage-about"></p>
+        <p class="players" id="stage-players"></p>
+        <a class="play" id="stage-play">Play</a>
+      </div>
+      <div class="scene" id="scene" aria-hidden="true"></div>
+    </section>
+
+    <!--
+      To add a game, replace the next <li class="soon"> with a copy of a finished
+      one. README.md has the steps. Nothing else on the page needs changing.
+      tone: dark background. accent: bright colour that dark text can sit on.
+      focus: the part of the cover to keep when it is cropped (x y).
+    -->
+    <ol class="games">
+      <li>
+        <a href="https://6x5-game.kismatpoudel.com.np/" style="--tone:#22343e; --accent:#ff6a45; --focus:50% 45%">
+          <img src="covers/fourfold-small.webp" data-cover="covers/fourfold.webp" width="600" height="400" alt="">
+          <span class="number" lang="ne" aria-hidden="true">१</span>
+          <span class="name">Fourfold</span>
+          <span class="about">Tic-tac-toe grown up. Build lines of three, four and more on a 6×5 board and collect the most points.</span>
+          <span class="players">1 or 2 players, on one screen or online</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://baghchaal.kismatpoudel.com.np/" style="--tone:#6d3f10; --accent:#ffb52e; --focus:50% 50%">
+          <img src="covers/baaghchal-small.webp" data-cover="covers/baaghchal.webp" width="600" height="400" alt="">
+          <span class="number" lang="ne" aria-hidden="true">२</span>
+          <span class="name">Baaghchal</span>
+          <span class="nepali" lang="ne">बाघचाल</span>
+          <span class="about">Nepal's traditional board game. Four tigers hunt, twenty goats try to box them in.</span>
+          <span class="players">1 or 2 players, on one screen or online</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://football-game.kismatpoudel.com.np/" style="--tone:#0c4a33; --accent:#ffc83d; --focus:74% 50%">
+          <img src="covers/football-legend-small.webp" data-cover="covers/football-legend.webp" width="600" height="400" alt="">
+          <span class="number" lang="ne" aria-hidden="true">३</span>
+          <span class="name">Football Legend</span>
+          <span class="about">Dive for ten shots in goal, take ten chances up front, or dribble and pass your way through a defence.</span>
+          <span class="players">1 player</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://tank-game.kismatpoudel.com.np/" style="--tone:#3d3b26; --accent:#ff8238; --focus:72% 60%">
+          <img src="covers/tank-duel-small.webp" data-cover="covers/tank-duel.webp" width="600" height="400" alt="">
+          <span class="number" lang="ne" aria-hidden="true">४</span>
+          <span class="name">Tank Duel</span>
+          <span class="about">Two tanks, one screen. Shells bounce off concrete, and your own can hit you.</span>
+          <span class="players">2 players, on one screen</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://cricket.kismatpoudel.com.np/" style="--tone:#87291c; --accent:#f2c14e; --focus:58% 40%">
+          <img src="covers/gully-cricket-small.webp" data-cover="covers/gully-cricket.webp" width="600" height="400" alt="">
+          <span class="number" lang="ne" aria-hidden="true">५</span>
+          <span class="name">Gully Cricket</span>
+          <span class="nepali" lang="ne">गल्ली क्रिकेट</span>
+          <span class="about">One-tap cricket in a Kathmandu alley. Hit the rooftops, spare the windows.</span>
+          <span class="players">1 player</span>
+        </a>
+      </li>
+      <li class="soon"><span class="number" lang="ne" aria-hidden="true">६</span><span class="name">Game 6 soon</span></li>
+      <li class="soon"><span class="number" lang="ne" aria-hidden="true">७</span><span class="name">Game 7 soon</span></li>
+      <li class="soon"><span class="number" lang="ne" aria-hidden="true">८</span><span class="name">Game 8 soon</span></li>
+      <li class="soon"><span class="number" lang="ne" aria-hidden="true">९</span><span class="name">Game 9 soon</span></li>
+      <li class="soon"><span class="number" lang="ne" aria-hidden="true">१०</span><span class="name">Game 10 soon</span></li>
+    </ol>
+  </main>
+</body>
+</html>
